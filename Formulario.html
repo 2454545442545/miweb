@@ -1,0 +1,46 @@
+<?php
+
+$nombre = "";
+$apellido = "";
+
+if (isset($_POST["nombre"])) {
+    $nombre = htmlspecialchars($_POST["nombre"]);
+}
+
+if (isset($_POST["apellido"])) {
+    $apellido = htmlspecialchars($_POST["apellido"]);
+}
+
+?>
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Recibido</title>
+</head>
+
+<body>
+
+    <h1>Formulario Recibido</h1>
+
+    <hr>
+
+    <h2>
+        Hola <?php echo $nombre . " " . $apellido; ?>
+    </h2>
+
+    <p>
+        Hemos recibido tu solicitud para Chanel.
+    </p>
+
+    <br>
+
+    <button onclick="window.location.href='Ahila programa.php'">
+        Volver al Inicio
+    </button>
+
+</body>
+
+</html>
